@@ -1,17 +1,28 @@
 extends CharacterBody2D
 
-func _ready() -> void:
-	pass # Replace with function body.
+var screen_size
+var width
+var height
 
-@export var speed = 400
+func _ready() -> void:
+	screen_size = get_viewport_rect().size
+	width = $CollisionShape2D.shape.size.x
+	height = $CollisionShape2D.shape.size.y
+
+@export var speed = 800
 
 func _process(_delta: float) -> void:
 	pass
 
 func get_input():
-	var input_direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	velocity = input_direction * speed
+	var input_magnitude = Input.get_axis("move_left", "move_right")
+	velocity = Vector2(input_magnitude, 0) * speed
 
 func _physics_process(_delta: float):
 	get_input()
 	move_and_slide()
+	position.x = clamp(
+		position.x,
+		width / 2,
+		screen_size.x - width / 2
+	)

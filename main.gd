@@ -4,8 +4,8 @@ extends Node2D
 
 func _ready() -> void:
 	var window_size = get_viewport().get_visible_rect().size
-	var posX = window_size.x / 2 # - player.width / 2
-	var posY = window_size.y / 2 # - player.height / 2
+	var posX = window_size.x / 2 - player.width / 2
+	var posY = window_size.y - player.height / 2 - 100
 	player.position.x = posX
 	player.position.y = posY
 
