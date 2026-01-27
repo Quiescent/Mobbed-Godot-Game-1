@@ -10,6 +10,7 @@ func _ready() -> void:
 	height = $CollisionShape2D.shape.size.y
 
 @export var speed = 800
+@export var health = 100
 
 func _process(_delta: float) -> void:
 	pass
