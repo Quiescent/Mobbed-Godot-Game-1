@@ -27,3 +27,7 @@ func _physics_process(_delta: float):
 		width / 2,
 		screen_size.x - width / 2
 	)
+
+
+func _on_test_enemy_collided() -> void:
+	health -= 10
