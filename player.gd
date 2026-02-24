@@ -6,8 +6,8 @@ var height
 
 func _ready() -> void:
 	screen_size = get_viewport_rect().size
-	width = $CollisionShape2D.shape.size.x
-	height = $CollisionShape2D.shape.size.y
+	width = $PlayerCollisionShape.shape.size.x
+	height = $PlayerCollisionShape.shape.size.y
 
 @export var speed = 800
 @export var health = 100
@@ -28,6 +28,5 @@ func _physics_process(_delta: float):
 		screen_size.x - width / 2
 	)
 
-
-func _on_test_enemy_collided() -> void:
+func on_enemy_collided() -> void:
 	health -= 10

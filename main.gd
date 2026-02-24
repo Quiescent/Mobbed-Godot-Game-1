@@ -1,5 +1,7 @@
 extends Node2D
 
+@export var enemy_scene: PackedScene
+
 @onready var player = $Player
 
 func _ready() -> void:
@@ -12,3 +14,10 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	$PlayerHealthDisplay.text = str(player.health)
+
+
+func _on_enemy_spawn_timer_timeout() -> void:
+	var newEnemy = enemy_scene.instantiate()
+	newEnemy.position.x = 40
+	newEnemy.position.y = 10
+	add_child(newEnemy)

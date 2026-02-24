@@ -1,8 +1,6 @@
 extends RigidBody2D
 
-@export var speed = 100
-
-signal collided
+@export var speed = 20
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,5 +10,5 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	var collision = move_and_collide(linear_velocity)
 	if (collision != null):
-		collided.emit()
+		collision.get_collider().on_enemy_collided()
 		queue_free()
