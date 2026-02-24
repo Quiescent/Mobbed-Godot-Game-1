@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvhlcdg6ik6m0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_r63to"]
+font_size = 70
+
+[node name="StartRoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 232.0
+offset_right = 439.0
+offset_bottom = 328.0
+text = "Ready?"
+label_settings = SubResource("LabelSettings_r63to")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.062
+anchor_bottom = 0.02
+offset_left = 168.0
+offset_top = 392.0
+offset_right = 432.32
+offset_bottom = 448.0
+text = "START!"

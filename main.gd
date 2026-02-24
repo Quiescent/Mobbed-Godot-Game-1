@@ -15,7 +15,6 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	$PlayerHealthDisplay.text = str(player.health)
 
-
 func _on_enemy_spawn_timer_timeout() -> void:
 	var newEnemy = enemy_scene.instantiate()
 	var window_size = get_viewport().get_visible_rect().size
