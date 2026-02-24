@@ -18,6 +18,9 @@ func _process(_delta: float) -> void:
 
 func _on_enemy_spawn_timer_timeout() -> void:
 	var newEnemy = enemy_scene.instantiate()
-	newEnemy.position.x = 40
+	var window_size = get_viewport().get_visible_rect().size
+	var padding_x = 10;
+	var x_position = randi_range(padding_x, window_size.x - padding_x)
+	newEnemy.position.x = x_position
 	newEnemy.position.y = 10
 	add_child(newEnemy)
