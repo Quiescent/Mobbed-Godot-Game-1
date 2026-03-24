@@ -30,3 +30,7 @@ func _physics_process(_delta: float):
 
 func on_enemy_collided() -> void:
 	health -= 10
+	if (health == 0):
+		# TODO: how do we pass data to a scene we switch to?
+		# START HERE!!!
+		get_tree().change_scene_to_file("res://game-over-screen.tscn")

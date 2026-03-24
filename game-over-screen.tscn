@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3 uid="uid://cm6qubp28vk76"]
+
+[ext_resource type="Script" uid="uid://b6813v15sqgvl" path="res://start_screen.gd" id="1_gvqcw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_r63to"]
+font_size = 70
+
+[node name="GameOverRoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gvqcw")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 207.0
+offset_right = 517.0
+offset_bottom = 303.0
+text = "Game Over"
+label_settings = SubResource("LabelSettings_r63to")
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 137.0
+offset_top = 338.0
+offset_right = 517.0
+offset_bottom = 434.0
+text = "Score: -inf"
+label_settings = SubResource("LabelSettings_r63to")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.062
+anchor_bottom = 0.02
+offset_left = 166.0
+offset_top = 471.0
+offset_right = 430.32
+offset_bottom = 527.0
+text = "START!"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
