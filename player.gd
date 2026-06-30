@@ -4,6 +4,8 @@ var screen_size
 var width
 var height
 
+signal health_empty
+
 func _ready() -> void:
 	screen_size = get_viewport_rect().size
 	width = $PlayerCollisionShape.shape.size.x
@@ -29,8 +31,6 @@ func _physics_process(_delta: float):
 	)
 
 func on_enemy_collided() -> void:
-	health -= 10
+	health -= 50
 	if (health == 0):
-		# TODO: how do we pass data to a scene we switch to?
-		# START HERE!!!
-		get_tree().change_scene_to_file("res://game-over-screen.tscn")
+		health_empty.emit()

@@ -24,6 +24,7 @@ text = "Game Over"
 label_settings = SubResource("LabelSettings_r63to")
 
 [node name="Label2" type="Label" parent="."]
+layout_mode = 0
 offset_left = 137.0
 offset_top = 338.0
 offset_right = 517.0
