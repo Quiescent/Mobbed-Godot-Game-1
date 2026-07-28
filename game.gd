@@ -30,7 +30,7 @@ func _on_enemy_spawn_timer_timeout() -> void:
 
 
 func _on_player_health_empty() -> void:
-	game_over.emit()
+	game_over.emit(score)
 
 func _on_score_timer_timeout() -> void:
 	score += 1

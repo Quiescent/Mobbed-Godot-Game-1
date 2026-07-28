@@ -29,7 +29,7 @@ offset_top = 8.0
 offset_right = 728.0
 offset_bottom = 145.0
 theme_override_font_sizes/font_size = 100
-text = "TEST"
+text = "0"
 
 [connection signal="health_empty" from="Player" to="." method="_on_player_health_empty"]
 [connection signal="timeout" from="EnemySpawnTimer" to="." method="_on_enemy_spawn_timer_timeout"]

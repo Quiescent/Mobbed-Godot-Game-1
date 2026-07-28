@@ -14,7 +14,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_gvqcw")
 
-[node name="Label" type="Label" parent="."]
+[node name="HeadingLabel" type="Label" parent="."]
 layout_mode = 0
 offset_left = 137.0
 offset_top = 207.0
@@ -23,13 +23,13 @@ offset_bottom = 303.0
 text = "Game Over"
 label_settings = SubResource("LabelSettings_r63to")
 
-[node name="Label2" type="Label" parent="."]
+[node name="ScoreLabel" type="Label" parent="."]
 layout_mode = 0
 offset_left = 137.0
 offset_top = 338.0
 offset_right = 517.0
 offset_bottom = 434.0
-text = "Score: -inf"
+text = "Score: "
 label_settings = SubResource("LabelSettings_r63to")
 
 [node name="Button" type="Button" parent="."]

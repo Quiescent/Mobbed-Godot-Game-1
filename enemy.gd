@@ -9,6 +9,9 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	var collision = move_and_collide(linear_velocity)
-	if (collision != null):
+	var window_size = get_viewport().get_visible_rect().size
+	if (position.y - $CollisionShape2D.shape.size.y >= window_size.y):
+		queue_free()
+	elif (collision != null):
 		collision.get_collider().on_enemy_collided()
 		queue_free()

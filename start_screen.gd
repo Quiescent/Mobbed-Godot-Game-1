@@ -11,6 +11,8 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
+func set_score(score) -> void:
+	$ScoreLabel.text = 'Score: ' + str(score)
 
 func _on_button_pressed() -> void:
 	start_game.emit()
