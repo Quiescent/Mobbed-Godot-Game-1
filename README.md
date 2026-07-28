@@ -16,17 +16,16 @@
 Make something where a dot moves:
  - [X] left and right with the corresponding arrow keys, and
  - [X] it can't leave the game area, then
- - [ ] obstacles fall from the top, giving you a reason to move.
+ - [ ] like arkenoid(?), you bounce a ball from the bottom to the top
+       and break bricks.
    - [X] Have an object that can move from top to bottom (appearing
          off screen),
    - [X] If that object hits the player, something happens,
-   - [ ] Objects should "gracefully disintegrate" when they hit the
+   - [X] Objects should "gracefully disintegrate" when they hit the
          bottom.  NB: objects can be off the screen above, but not
          below.
-   - [ ] Have many objects falling at random intervals from random
-         places, and random speeds.
-   - [ ] It should get harder over time.
- - [ ] Counter for score.
+   - [ ] START HERE!!!  Brainstorm new game.
+ - [X] Counter for score.
  - [ ] Sprites.
 
 # Objective
